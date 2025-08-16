@@ -37,7 +37,10 @@ Ele serve como ponto de entrada e documentação central para navegar entre os d
 ---
 
 ## ⚛️ Quantumbros
-- **João Vitor Choueri Branco**   **21.01075-7** 
-- **Vitor Guirão Soller**         **21.01444-2**
+- **[João Vitor Choueri Branco](https://www.linkedin.com/in/joão-vitor-choueri-branco-a756ab209)**   **21.01075-7** 
+- **[Vitor Guirão Soller](https://www.linkedin.com/in/vitor-soller)**         **21.01444-2**
+
+## 🧠 Orientador
+- **[Prof. Dr. Sandro Martini](https://www.linkedin.com/in/profsandromartini1972)**
 
 ## 👋 Agradecimentos
