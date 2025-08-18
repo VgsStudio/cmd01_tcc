@@ -6,6 +6,8 @@ O projeto é composto por diferentes repositórios, cada um dedicado a uma parte
 
 ---
 
+## 📂 Descriação
+
 ## 📂 Repositórios do Projeto
 
 - **Estudo Teórico do Algoritmo de Shor**  
