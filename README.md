@@ -1,8 +1,8 @@
-# CMD01 -TCC - Computação Quântica
+# CMD01 -TCC - Introdução a Computação Quântica com Raspberry Pi
 
-Este repositório centraliza os links e a organização do Trabalho de Conclusão de Curso em Engenharia da Computação (Instituto Mauá de Tecnologia, 2025).  
+O presente trabalho tem como objetivo apresentar um estudo introdutório à Computação Quântica, abordando uma parte teórica – tópicos iniciais para o aprendizado nesta área – e uma parte prática – a criação de um simulador de computador quântico utilizando Raspberry Pi, que executa uma aplicação prática com a biblioteca Qiskit em Python. A partir do desenvolvimento de seminários sobre diversos subtópicos da área, foram adquiridos vários conhecimentos que, ao final, possibilitaram a criação da aplicação prática supracitada. Como resultado, é fornecido um material introdutório acessível, contribuindo para a disseminação da computação quântica no Brasil e incentivando novos estudos e aplicações na área.
 
-O projeto é composto por diferentes repositórios, cada um dedicado a uma parte específica do estudo e dos experimentos em Computação Quântica.
+Este repositório centraliza os links e a organização do Trabalho de Conclusão de Curso em Engenharia da Computação (Instituto Mauá de Tecnologia, 2025).  O projeto é composto por diferentes repositórios, cada um dedicado a uma parte específica do estudo e dos experimentos em Computação Quântica.
 
 ---
 
@@ -26,8 +26,8 @@ O projeto é composto por diferentes repositórios, cada um dedicado a uma parte
   [cmd01_tcc_raspberry](https://github.com/VgsStudio/cmd01_tcc_raspberry)  
   Controle de experimentos utilizando um Raspberry Pi.
   - Experiment 1: LED Quantum Hadamard
-  - Experiment 2: OLED Calculator
-  - Experiment 3: Quantum Toffoli Gate
+  - Experiment 2: OLED Calculator with Qiskit
+  - Experiment 3: AND with Quantum Toffoli Gate
 
 ---
 
@@ -39,10 +39,12 @@ Ele serve como ponto de entrada e documentação central para navegar entre os d
 ---
 
 ## ⚛️ Quantumbros
-- **[João Vitor Choueri Branco](https://www.linkedin.com/in/joão-vitor-choueri-branco-a756ab209)**   **21.01075-7** 
+
+- **[João Vitor Choueri Branco](https://www.linkedin.com/in/joão-vitor-choueri-branco-a756ab209)**   **21.01075-7**
 - **[Vitor Guirão Soller](https://www.linkedin.com/in/vitor-soller)**         **21.01444-2**
 
 ## 🧠 Orientador
+
 - **[Prof. Dr. Sandro Martini](https://www.linkedin.com/in/profsandromartini1972)**
 
 ## 👋 Agradecimentos
